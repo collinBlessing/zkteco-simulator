@@ -1,0 +1,31 @@
+# dependencies / build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# runtime data
+data/
+*.sqlite
+*.sqlite-journal
+
+# biometric data — real templates/keys must NEVER be committed (ADR-011)
+data/biometric/
+*.bio
+*.key
+!/*.example.key
+
+# sidecar build/run artifacts (the sidecar itself is committed; jars are vendored)
+sidecar/out/
+
+# env & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
